@@ -120,5 +120,8 @@
     "@ffprobe-installer/ffprobe": "^1.4.2",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "overrides": {
+    "sharp": "^0.33.5"
   }
 }
